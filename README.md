@@ -1,4 +1,4 @@
-# Mon premier projet DevOps avec STARK
+# Projet STARK - Version developpeur B
 Formation DevOps - Apprentissage de Git
 
 
